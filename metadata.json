@@ -1,0 +1,5 @@
+{
+  "name": "HỆ THỐNG LẠI KIẾN THỨC",
+  "description": "Ứng dụng cho phép tạo câu hỏi trắc nghiệm tự động từ file PDF sử dụng AI Gemini. Người dùng có thể tùy chỉnh số lượng câu hỏi và thực hiện bài kiểm tra ngay lập tức.",
+  "requestFramePermissions": []
+}
